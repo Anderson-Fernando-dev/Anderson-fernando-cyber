@@ -8,61 +8,26 @@
 }
 
 
-.language-pt{
-  background-color: var(--white);
-color: var(--orange);
-padding: 5px;
-border-radius: 50% ;
-}
+
 
 /* blackGround-main*/
 
 .blackground-main,.translated-ltr{
   color: var(--white);
   width: 100%;
-  /*
-  background-size: 300% 300%;
-
-  background-image: linear-gradient(-45deg, #fa5b0f 0%,
-                                    #232328 25%,#232328 50%,
-                                    #0c8392 100%);
-                    -webkit-animation: animateBG 20s ease infinite;
-                            animation: animateBG 20s ease infinite;
-                            */
-
-  /*
-  background-color: #043e3a;
-  */
 background-image: linear-gradient( #0c8392 0%,
-                                     #075661 25%,#054048 50%,
+                                     #075661 25%,
+                                     #054048 50%,
                                     #010c0e 100%);
 }
 
-/*
-
-@-webkit-keyframes animateBG{
-  0%{
-    background-position: 0% 50%;
-  }
-  50%{
-    background-position: 100% 50%;
-  }
-
-  100%{
-    background-position: 0% 50%;
-  }
-}
-  */
 
 ul{
   text-decoration: none;
 }
 
 
-.session{
-  height: 100vh;
 
-}
 
 .card{
   /*
@@ -93,20 +58,7 @@ ul{
 }
 
 
-/*animation for menu*/
 
-.menubg{
- animation: bg-menu linear;
-    animation-timeline: scroll();
-    animation-range-start: 10vh;
-}
-
-@keyframes bg-menu{
-  to{
-    background: #232328;
-    opacity: 1;
-  }
-}
 
 
 

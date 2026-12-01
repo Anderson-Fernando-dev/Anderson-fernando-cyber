@@ -1,8 +1,8 @@
 import { Routes } from '@angular/router';
-import { Blog } from './pages/blog/blog';
+import { Home } from './pages/home/home';
 
 export const routes: Routes = [
-  {
-    path:"blog", component:Blog
-  }
+{
+  path:"home",component:Home
+}
 ];
