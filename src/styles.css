@@ -15,8 +15,8 @@
 .blackground-main,.translated-ltr{
   color: var(--white);
   width: 100%;
-background-image: linear-gradient( #0c8392 0%,
-                                     #075661 25%,
+background-image: linear-gradient( #075661 0%,
+
                                      #054048 50%,
                                     #010c0e 100%);
 }
@@ -30,11 +30,6 @@ ul{
 
 
 .card{
-  /*
-    border-left: 1px solid #fa5b0f;
-    border-right: 1px solid #fa5b0f;
-    border-bottom: 1px solid #fa5b0f;
-    */
     padding: 4px;
     border-bottom-left-radius: 5px;
     border-bottom-right-radius: 5px;
