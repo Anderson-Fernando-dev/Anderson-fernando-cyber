@@ -12,7 +12,7 @@
 
 /* blackGround-main*/
 
-.blackground-main,.translated-ltr{
+.blackground-main{
   color: var(--white);
   width: 100%;
 background-image: linear-gradient( #075661 0%,
@@ -85,38 +85,49 @@ color: var(--second-color);
 
 
 
-
-iframe.VIpgJd-ZVi9od-ORHb-OEVmcd {
-    display: none;
-    top: 0;
-    margin-top: 0;
-    }
-
-.translated-ltr{
-  margin-top: -100px;
-
+.VIpgJd-ZVi9od-ORHb-OEVmcd{
+  display: none !important;
 }
 
-#goog-gt-vt{
-  display: none;
+.VIpgJd-yAWNEb-L7lbkb>div{
+    display: none !important;
 }
 
-    .goog-te-gadget{
-        color: transparent !important;
-    }
-    .goog-te-combo{
-      padding: 2px;
-      border-radius: 5px;
-      color: #fff;
-      background-color: #198754;
-      position: absolute;
-
-    }
 
 
-    .VIpgJd-ZVi9od-l4eHX-hSRGPd{
-        display: none;
-    }
+/* Ocultar a barra superior do Google Translate */
+.goog-te-banner-frame.skiptranslate {
+  display: none !important;
+}
+
+/* Corrigir o deslocamento que o Google adiciona ao body */
+body{
+  top: 0 !important;
+  position: static !important;
+}
+
+
+/* Ocultar o tooltip de tradução */
+.goog-tooltip {
+  display: none !important;
+}
+
+.goog-tooltip:hover {
+  display: none !important;
+}
+
+/* Ocultar o destaque de texto traduzido */
+.goog-text-highlight {
+  background-color: transparent !important;
+  box-shadow: none !important;
+}
+
+/* Ocultar o elemento auxiliar do Google Translate */
+#google_translate_element {
+  display: none !important;
+}
+
+
 
 
 

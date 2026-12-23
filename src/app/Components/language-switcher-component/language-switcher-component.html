@@ -1,0 +1,35 @@
+<div class="flex items-center gap-1 rounded-full border border-gray-200
+             p-1 menubg">
+
+  <!-- Português -->
+  <button
+    (click)="changeLanguage('pt')"
+    [class.bg-white]="currentLanguage() === 'pt'"
+    [class.text-gray-900]="currentLanguage() === 'pt'"
+    [class.shadow-sm]="currentLanguage() === 'pt'"
+    [class.text-gray-500]="currentLanguage() !== 'pt'"
+    class="rounded-full px-4 py-2 text-sm font-semibold
+           transition-all duration-200 hover:text-gray-900">
+
+    PT
+  </button>
+
+  <!-- English -->
+  <button
+    (click)="changeLanguage('en')"
+    [class.bg-white]="currentLanguage() === 'en'"
+    [class.text-gray-900]="currentLanguage() === 'en'"
+    [class.shadow-sm]="currentLanguage() === 'en'"
+    [class.text-gray-500]="currentLanguage() !== 'en'"
+    class="rounded-full px-4 py-2 text-sm font-semibold
+           transition-all duration-200 hover:text-gray-900">
+
+    EN
+  </button>
+
+</div>
+
+<!-- Elemento utilizado pelo Google Translate -->
+<div id="google_translate_element" class="hidden"></div>
+
+

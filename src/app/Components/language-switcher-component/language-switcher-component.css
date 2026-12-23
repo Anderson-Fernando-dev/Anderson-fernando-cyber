@@ -1,0 +1,20 @@
+.menubg{
+ animation: bg-menu linear;
+    animation-timeline: scroll();
+    animation-range-start: 10vh;
+}
+
+@keyframes bg-menu{
+  to{
+    background: #232328;
+    opacity: 1;
+  }
+}
+
+
+.language-pt{
+  background-color: var(--white);
+color: var(--orange);
+padding: 5px;
+border-radius: 50% ;
+}

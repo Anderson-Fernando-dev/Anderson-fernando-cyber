@@ -3,6 +3,11 @@ import { Home } from './pages/home/home';
 
 export const routes: Routes = [
 {
-  path:"home",component:Home
+  path:'',
+  pathMatch:"full",
+  redirectTo:"Home"
+},{
+  path:"Home",component:Home
+
 }
 ];
